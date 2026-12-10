@@ -1,6 +1,7 @@
 {
   "id": "food",
   "version": "0.1.0",
+  "layer": "domain",
   "says": "Menus, options, tables, orders and the kitchen of a place that serves food.",
   "depends": { "core": "0.1.0", "app": "0.1.0" },
   "kinds": {
